@@ -1,3 +1,6 @@
+import { Search } from "lucide-react";
+import { FaMoon } from "react-icons/fa";
+
 const Navbar = () => {
   const links = [
     "Business",
@@ -25,6 +28,15 @@ const Navbar = () => {
               </p>
             );
           })}
+        </div>
+        <div className='flex items-center justify-center gap-4'>
+            <div className='relative bg-gray-200 p-2 rounded-lg'>
+                <Search className='absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground h-4 w-4' /> 
+                <input type="text" placeholder='Search news...' className='md:pl-10 pl-7 w-30 md:w-64 outline-none focus:outline-none' />
+            </div>
+            <button className='bg-gray-200 px-3 py-2 rounded-lg cursor-pointer'>
+                <FaMoon/>
+                            </button>
         </div>
       </div>
     </div>
